@@ -82,18 +82,22 @@ This Java-based BTO Management System simulates Singapore's HDB BTO process. It 
 <p align="center">
   <img src="UML Class Diagram.jpg" alt="UML Class Diagram" width="720" />
 </p>
+<p align="center"><sub>Full class hierarchy: the <code>User</code> base class, the <code>Applicant</code>/<code>Manager</code> subclasses, and how <code>BTO</code>, <code>BTOApplication</code>, <code>OfficerProject</code>, <code>Unit</code>, and <code>Enquiry</code> relate to them.</sub></p>
 
 <p align="center">
   <img src="UML Sequence Diagram- Applicant.jpg" alt="UML Sequence Diagram: Applicant" width="720" />
 </p>
+<p align="center"><sub>Applicant flow: login, browsing/applying for a BTO project, and withdrawing or enquiring.</sub></p>
 
 <p align="center">
   <img src="UML Sequence Diagram- Officer.jpg" alt="UML Sequence Diagram: Officer" width="720" />
 </p>
+<p align="center"><sub>Officer flow: registering for a project, approving applicants, and booking flats.</sub></p>
 
 <p align="center">
   <img src="UML Sequence Diagram- Manager.jpg" alt="UML Sequence Diagram: Manager" width="720" />
 </p>
+<p align="center"><sub>Manager flow: creating/editing projects, approving officer registrations, and generating reports.</sub></p>
 
 ## Directory Structure
 
@@ -105,7 +109,7 @@ This Java-based BTO Management System simulates Singapore's HDB BTO process. It 
     ProjectList.csv
 /src/
     menu/                <- CLI Menus
-		Main.java               <- Entry point
+        Main.java         <- Entry point
     entities/            <- Core entity classes
     helper/              <- Utilities (e.g. input validation)
 ```
@@ -143,7 +147,7 @@ GreenView,Yishun,...,M1234567Z,10,S1234567A,S7654321B
 
 ## Testing
 
-- Refer to `Chapter 5` (provided separately) for manual test scenarios
+- Refer to `Chapter 5` of the original assignment report (not included in this archive) for manual test scenarios
 - Common scenarios include:
   - Valid and invalid login
   - Flat booking logic
